@@ -26,7 +26,18 @@ source code.
 
 A step-by-step user guide for every job, with pictures, comes inside the download and opens from
 **Help** in HMS.
+## Screenshots
 
+| | |
+|---|---|
+| ![Home dashboard](01-home.png) | ![Bed board](02-bed-board.png) |
+| **Home:** what needs doing now, at a glance | **Bed board:** every bed by ward, free, occupied or being cleaned |
+| ![Nursing station](03-nursing-station.png) | ![Lab worklist](04-lab-worklist.png) |
+| **Nursing station:** doses and vitals due, with a 24-hour dose strip per patient | **Lab worklist:** samples by stage with turnaround countdowns |
+| ![Billing](05-billing.png) | ![Executive dashboard](06-executive-dashboard.png) |
+| **Billing:** the day's bills and collections by mode | **Executive dashboard:** revenue, occupancy and visits for the owner |
+
+_Screens from a test installation with made-up demo patients._
 ## The 7-day evaluation
 
 HMS runs **fully for 7 days from installation**, with no licence needed. After that it becomes
