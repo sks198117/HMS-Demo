@@ -85,5 +85,9 @@ redistribution, no real patient data, and no warranty. Third-party components in
 
 ## Contact
 
-For a licence, a guided demonstration or help with the evaluation, open an
-[issue](../../issues) in this repository.
+For a licence, a guided demonstration, or help with the evaluation:
+
+- **E-mail:** pailogix@outlook.com
+- Or open an [issue](../../issues) in this repository.
+
+Please do not send real patient data, by e-mail or in an issue.
